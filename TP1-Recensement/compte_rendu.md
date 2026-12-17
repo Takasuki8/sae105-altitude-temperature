@@ -1,7 +1,7 @@
 # TP1 Recensement - Compte rendu
 
 SAE 105 - Traitement des données
-NOM1 Prénom1 / NOM2 Prénom2
+NGNAGOIA Etienne / THAMBIPILLAI Nathorshana
 
 ## Problématique
 
